@@ -1,0 +1,37 @@
+
+Call:
+matchit(formula = treat_freedom ~ gdp + social + health + generosity + 
+    corruption, data = hdata, method = "nearest", distance = "logit")
+
+Summary of Balance for All Data:
+           Means Treated Means Control Std. Mean Diff. Var. Ratio eCDF Mean eCDF Max
+distance          0.7887        0.2113          1.9555     2.5314    0.4233   0.7066
+gdp               5.6416        0.8971          1.1244    26.5896    0.3622   0.6421
+social            1.0139        0.9942          0.0681     0.7648    0.0593   0.1624
+health           35.8590        1.0838          1.0756    34.5134    0.3600   0.5812
+generosity        0.1162        0.1909         -0.3718     3.1043    0.1315   0.3210
+corruption        0.4889        0.0993          1.2607    10.2030    0.3794   0.6679
+
+Summary of Balance for Matched Data:
+           Means Treated Means Control Std. Mean Diff. Var. Ratio eCDF Mean eCDF Max
+distance          0.7887        0.2113          1.9555     2.5314    0.4233   0.7066
+gdp               5.6416        0.8971          1.1244    26.5896    0.3622   0.6421
+social            1.0139        0.9942          0.0681     0.7648    0.0593   0.1624
+health           35.8590        1.0838          1.0756    34.5134    0.3600   0.5812
+generosity        0.1162        0.1909         -0.3718     3.1043    0.1315   0.3210
+corruption        0.4889        0.0993          1.2607    10.2030    0.3794   0.6679
+           Std. Pair Dist.
+distance            1.9555
+gdp                 1.1381
+social              1.5574
+health              1.0774
+generosity          0.9854
+corruption          1.2992
+
+Sample Sizes:
+          Control Treated
+All           542     542
+Matched       542     542
+Unmatched       0       0
+Discarded       0       0
+

@@ -1,0 +1,731 @@
+country,.model,year,happiness,.mean
+Afghanistan,ARIMA(happiness ~ year),2022,NA,NA
+Afghanistan,ARIMA(happiness ~ year),2023,NA,NA
+Afghanistan,ARIMA(happiness ~ year),2024,NA,NA
+Afghanistan,ARIMA(happiness ~ year),2025,NA,NA
+Afghanistan,ARIMA(happiness ~ year),2026,NA,NA
+Albania,ARIMA(happiness ~ year),2022,NA,NA
+Albania,ARIMA(happiness ~ year),2023,NA,NA
+Albania,ARIMA(happiness ~ year),2024,NA,NA
+Albania,ARIMA(happiness ~ year),2025,NA,NA
+Albania,ARIMA(happiness ~ year),2026,NA,NA
+Algeria,ARIMA(happiness ~ year),2022,NA,NA
+Algeria,ARIMA(happiness ~ year),2023,NA,NA
+Algeria,ARIMA(happiness ~ year),2024,NA,NA
+Algeria,ARIMA(happiness ~ year),2025,NA,NA
+Algeria,ARIMA(happiness ~ year),2026,NA,NA
+Argentina,ARIMA(happiness ~ year),2022,NA,NA
+Argentina,ARIMA(happiness ~ year),2023,NA,NA
+Argentina,ARIMA(happiness ~ year),2024,NA,NA
+Argentina,ARIMA(happiness ~ year),2025,NA,NA
+Argentina,ARIMA(happiness ~ year),2026,NA,NA
+Armenia,ARIMA(happiness ~ year),2022,NA,NA
+Armenia,ARIMA(happiness ~ year),2023,NA,NA
+Armenia,ARIMA(happiness ~ year),2024,NA,NA
+Armenia,ARIMA(happiness ~ year),2025,NA,NA
+Armenia,ARIMA(happiness ~ year),2026,NA,NA
+Australia,ARIMA(happiness ~ year),2022,NA,NA
+Australia,ARIMA(happiness ~ year),2023,NA,NA
+Australia,ARIMA(happiness ~ year),2024,NA,NA
+Australia,ARIMA(happiness ~ year),2025,NA,NA
+Australia,ARIMA(happiness ~ year),2026,NA,NA
+Austria,ARIMA(happiness ~ year),2022,NA,NA
+Austria,ARIMA(happiness ~ year),2023,NA,NA
+Austria,ARIMA(happiness ~ year),2024,NA,NA
+Austria,ARIMA(happiness ~ year),2025,NA,NA
+Austria,ARIMA(happiness ~ year),2026,NA,NA
+Azerbaijan,ARIMA(happiness ~ year),2022,NA,NA
+Azerbaijan,ARIMA(happiness ~ year),2023,NA,NA
+Azerbaijan,ARIMA(happiness ~ year),2024,NA,NA
+Azerbaijan,ARIMA(happiness ~ year),2025,NA,NA
+Azerbaijan,ARIMA(happiness ~ year),2026,NA,NA
+Bahrain,ARIMA(happiness ~ year),2022,NA,NA
+Bahrain,ARIMA(happiness ~ year),2023,NA,NA
+Bahrain,ARIMA(happiness ~ year),2024,NA,NA
+Bahrain,ARIMA(happiness ~ year),2025,NA,NA
+Bahrain,ARIMA(happiness ~ year),2026,NA,NA
+Bangladesh,ARIMA(happiness ~ year),2022,NA,NA
+Bangladesh,ARIMA(happiness ~ year),2023,NA,NA
+Bangladesh,ARIMA(happiness ~ year),2024,NA,NA
+Bangladesh,ARIMA(happiness ~ year),2025,NA,NA
+Bangladesh,ARIMA(happiness ~ year),2026,NA,NA
+Belarus,ARIMA(happiness ~ year),2022,NA,NA
+Belarus,ARIMA(happiness ~ year),2023,NA,NA
+Belarus,ARIMA(happiness ~ year),2024,NA,NA
+Belarus,ARIMA(happiness ~ year),2025,NA,NA
+Belarus,ARIMA(happiness ~ year),2026,NA,NA
+Belgium,ARIMA(happiness ~ year),2022,NA,NA
+Belgium,ARIMA(happiness ~ year),2023,NA,NA
+Belgium,ARIMA(happiness ~ year),2024,NA,NA
+Belgium,ARIMA(happiness ~ year),2025,NA,NA
+Belgium,ARIMA(happiness ~ year),2026,NA,NA
+Benin,ARIMA(happiness ~ year),2022,NA,NA
+Benin,ARIMA(happiness ~ year),2023,NA,NA
+Benin,ARIMA(happiness ~ year),2024,NA,NA
+Benin,ARIMA(happiness ~ year),2025,NA,NA
+Benin,ARIMA(happiness ~ year),2026,NA,NA
+Bolivia,ARIMA(happiness ~ year),2022,NA,NA
+Bolivia,ARIMA(happiness ~ year),2023,NA,NA
+Bolivia,ARIMA(happiness ~ year),2024,NA,NA
+Bolivia,ARIMA(happiness ~ year),2025,NA,NA
+Bolivia,ARIMA(happiness ~ year),2026,NA,NA
+Bosnia & Herzegovina,ARIMA(happiness ~ year),2022,NA,NA
+Bosnia & Herzegovina,ARIMA(happiness ~ year),2023,NA,NA
+Bosnia & Herzegovina,ARIMA(happiness ~ year),2024,NA,NA
+Bosnia & Herzegovina,ARIMA(happiness ~ year),2025,NA,NA
+Bosnia & Herzegovina,ARIMA(happiness ~ year),2026,NA,NA
+Botswana,ARIMA(happiness ~ year),2022,NA,NA
+Botswana,ARIMA(happiness ~ year),2023,NA,NA
+Botswana,ARIMA(happiness ~ year),2024,NA,NA
+Botswana,ARIMA(happiness ~ year),2025,NA,NA
+Botswana,ARIMA(happiness ~ year),2026,NA,NA
+Brazil,ARIMA(happiness ~ year),2022,NA,NA
+Brazil,ARIMA(happiness ~ year),2023,NA,NA
+Brazil,ARIMA(happiness ~ year),2024,NA,NA
+Brazil,ARIMA(happiness ~ year),2025,NA,NA
+Brazil,ARIMA(happiness ~ year),2026,NA,NA
+Bulgaria,ARIMA(happiness ~ year),2022,NA,NA
+Bulgaria,ARIMA(happiness ~ year),2023,NA,NA
+Bulgaria,ARIMA(happiness ~ year),2024,NA,NA
+Bulgaria,ARIMA(happiness ~ year),2025,NA,NA
+Bulgaria,ARIMA(happiness ~ year),2026,NA,NA
+Burkina Faso,ARIMA(happiness ~ year),2022,NA,NA
+Burkina Faso,ARIMA(happiness ~ year),2023,NA,NA
+Burkina Faso,ARIMA(happiness ~ year),2024,NA,NA
+Burkina Faso,ARIMA(happiness ~ year),2025,NA,NA
+Burkina Faso,ARIMA(happiness ~ year),2026,NA,NA
+Burundi,ARIMA(happiness ~ year),2022,NA,NA
+Burundi,ARIMA(happiness ~ year),2023,NA,NA
+Burundi,ARIMA(happiness ~ year),2024,NA,NA
+Burundi,ARIMA(happiness ~ year),2025,NA,NA
+Burundi,ARIMA(happiness ~ year),2026,NA,NA
+Cambodia,ARIMA(happiness ~ year),2022,NA,NA
+Cambodia,ARIMA(happiness ~ year),2023,NA,NA
+Cambodia,ARIMA(happiness ~ year),2024,NA,NA
+Cambodia,ARIMA(happiness ~ year),2025,NA,NA
+Cambodia,ARIMA(happiness ~ year),2026,NA,NA
+Cameroon,ARIMA(happiness ~ year),2022,NA,NA
+Cameroon,ARIMA(happiness ~ year),2023,NA,NA
+Cameroon,ARIMA(happiness ~ year),2024,NA,NA
+Cameroon,ARIMA(happiness ~ year),2025,NA,NA
+Cameroon,ARIMA(happiness ~ year),2026,NA,NA
+Canada,ARIMA(happiness ~ year),2022,NA,NA
+Canada,ARIMA(happiness ~ year),2023,NA,NA
+Canada,ARIMA(happiness ~ year),2024,NA,NA
+Canada,ARIMA(happiness ~ year),2025,NA,NA
+Canada,ARIMA(happiness ~ year),2026,NA,NA
+Chad,ARIMA(happiness ~ year),2022,NA,NA
+Chad,ARIMA(happiness ~ year),2023,NA,NA
+Chad,ARIMA(happiness ~ year),2024,NA,NA
+Chad,ARIMA(happiness ~ year),2025,NA,NA
+Chad,ARIMA(happiness ~ year),2026,NA,NA
+Chile,ARIMA(happiness ~ year),2022,NA,NA
+Chile,ARIMA(happiness ~ year),2023,NA,NA
+Chile,ARIMA(happiness ~ year),2024,NA,NA
+Chile,ARIMA(happiness ~ year),2025,NA,NA
+Chile,ARIMA(happiness ~ year),2026,NA,NA
+China,ARIMA(happiness ~ year),2022,NA,NA
+China,ARIMA(happiness ~ year),2023,NA,NA
+China,ARIMA(happiness ~ year),2024,NA,NA
+China,ARIMA(happiness ~ year),2025,NA,NA
+China,ARIMA(happiness ~ year),2026,NA,NA
+Colombia,ARIMA(happiness ~ year),2022,NA,NA
+Colombia,ARIMA(happiness ~ year),2023,NA,NA
+Colombia,ARIMA(happiness ~ year),2024,NA,NA
+Colombia,ARIMA(happiness ~ year),2025,NA,NA
+Colombia,ARIMA(happiness ~ year),2026,NA,NA
+Congo - Brazzaville,ARIMA(happiness ~ year),2022,NA,NA
+Congo - Brazzaville,ARIMA(happiness ~ year),2023,NA,NA
+Congo - Brazzaville,ARIMA(happiness ~ year),2024,NA,NA
+Congo - Brazzaville,ARIMA(happiness ~ year),2025,NA,NA
+Congo - Brazzaville,ARIMA(happiness ~ year),2026,NA,NA
+Congo - Kinshasa,ARIMA(happiness ~ year),2021,NA,NA
+Congo - Kinshasa,ARIMA(happiness ~ year),2022,NA,NA
+Congo - Kinshasa,ARIMA(happiness ~ year),2023,NA,NA
+Congo - Kinshasa,ARIMA(happiness ~ year),2024,NA,NA
+Congo - Kinshasa,ARIMA(happiness ~ year),2025,NA,NA
+Costa Rica,ARIMA(happiness ~ year),2022,NA,NA
+Costa Rica,ARIMA(happiness ~ year),2023,NA,NA
+Costa Rica,ARIMA(happiness ~ year),2024,NA,NA
+Costa Rica,ARIMA(happiness ~ year),2025,NA,NA
+Costa Rica,ARIMA(happiness ~ year),2026,NA,NA
+Croatia,ARIMA(happiness ~ year),2022,NA,NA
+Croatia,ARIMA(happiness ~ year),2023,NA,NA
+Croatia,ARIMA(happiness ~ year),2024,NA,NA
+Croatia,ARIMA(happiness ~ year),2025,NA,NA
+Croatia,ARIMA(happiness ~ year),2026,NA,NA
+Cyprus,ARIMA(happiness ~ year),2022,NA,NA
+Cyprus,ARIMA(happiness ~ year),2023,NA,NA
+Cyprus,ARIMA(happiness ~ year),2024,NA,NA
+Cyprus,ARIMA(happiness ~ year),2025,NA,NA
+Cyprus,ARIMA(happiness ~ year),2026,NA,NA
+Czechia,ARIMA(happiness ~ year),2022,NA,NA
+Czechia,ARIMA(happiness ~ year),2023,NA,NA
+Czechia,ARIMA(happiness ~ year),2024,NA,NA
+Czechia,ARIMA(happiness ~ year),2025,NA,NA
+Czechia,ARIMA(happiness ~ year),2026,NA,NA
+Côte d’Ivoire,ARIMA(happiness ~ year),2022,NA,NA
+Côte d’Ivoire,ARIMA(happiness ~ year),2023,NA,NA
+Côte d’Ivoire,ARIMA(happiness ~ year),2024,NA,NA
+Côte d’Ivoire,ARIMA(happiness ~ year),2025,NA,NA
+Côte d’Ivoire,ARIMA(happiness ~ year),2026,NA,NA
+Denmark,ARIMA(happiness ~ year),2022,NA,NA
+Denmark,ARIMA(happiness ~ year),2023,NA,NA
+Denmark,ARIMA(happiness ~ year),2024,NA,NA
+Denmark,ARIMA(happiness ~ year),2025,NA,NA
+Denmark,ARIMA(happiness ~ year),2026,NA,NA
+Dominican Republic,ARIMA(happiness ~ year),2022,NA,NA
+Dominican Republic,ARIMA(happiness ~ year),2023,NA,NA
+Dominican Republic,ARIMA(happiness ~ year),2024,NA,NA
+Dominican Republic,ARIMA(happiness ~ year),2025,NA,NA
+Dominican Republic,ARIMA(happiness ~ year),2026,NA,NA
+Ecuador,ARIMA(happiness ~ year),2022,NA,NA
+Ecuador,ARIMA(happiness ~ year),2023,NA,NA
+Ecuador,ARIMA(happiness ~ year),2024,NA,NA
+Ecuador,ARIMA(happiness ~ year),2025,NA,NA
+Ecuador,ARIMA(happiness ~ year),2026,NA,NA
+Egypt,ARIMA(happiness ~ year),2022,NA,NA
+Egypt,ARIMA(happiness ~ year),2023,NA,NA
+Egypt,ARIMA(happiness ~ year),2024,NA,NA
+Egypt,ARIMA(happiness ~ year),2025,NA,NA
+Egypt,ARIMA(happiness ~ year),2026,NA,NA
+El Salvador,ARIMA(happiness ~ year),2022,NA,NA
+El Salvador,ARIMA(happiness ~ year),2023,NA,NA
+El Salvador,ARIMA(happiness ~ year),2024,NA,NA
+El Salvador,ARIMA(happiness ~ year),2025,NA,NA
+El Salvador,ARIMA(happiness ~ year),2026,NA,NA
+Estonia,ARIMA(happiness ~ year),2022,NA,NA
+Estonia,ARIMA(happiness ~ year),2023,NA,NA
+Estonia,ARIMA(happiness ~ year),2024,NA,NA
+Estonia,ARIMA(happiness ~ year),2025,NA,NA
+Estonia,ARIMA(happiness ~ year),2026,NA,NA
+Ethiopia,ARIMA(happiness ~ year),2022,NA,NA
+Ethiopia,ARIMA(happiness ~ year),2023,NA,NA
+Ethiopia,ARIMA(happiness ~ year),2024,NA,NA
+Ethiopia,ARIMA(happiness ~ year),2025,NA,NA
+Ethiopia,ARIMA(happiness ~ year),2026,NA,NA
+Finland,ARIMA(happiness ~ year),2022,NA,NA
+Finland,ARIMA(happiness ~ year),2023,NA,NA
+Finland,ARIMA(happiness ~ year),2024,NA,NA
+Finland,ARIMA(happiness ~ year),2025,NA,NA
+Finland,ARIMA(happiness ~ year),2026,NA,NA
+France,ARIMA(happiness ~ year),2022,NA,NA
+France,ARIMA(happiness ~ year),2023,NA,NA
+France,ARIMA(happiness ~ year),2024,NA,NA
+France,ARIMA(happiness ~ year),2025,NA,NA
+France,ARIMA(happiness ~ year),2026,NA,NA
+Gabon,ARIMA(happiness ~ year),2022,NA,NA
+Gabon,ARIMA(happiness ~ year),2023,NA,NA
+Gabon,ARIMA(happiness ~ year),2024,NA,NA
+Gabon,ARIMA(happiness ~ year),2025,NA,NA
+Gabon,ARIMA(happiness ~ year),2026,NA,NA
+Georgia,ARIMA(happiness ~ year),2022,NA,NA
+Georgia,ARIMA(happiness ~ year),2023,NA,NA
+Georgia,ARIMA(happiness ~ year),2024,NA,NA
+Georgia,ARIMA(happiness ~ year),2025,NA,NA
+Georgia,ARIMA(happiness ~ year),2026,NA,NA
+Germany,ARIMA(happiness ~ year),2022,NA,NA
+Germany,ARIMA(happiness ~ year),2023,NA,NA
+Germany,ARIMA(happiness ~ year),2024,NA,NA
+Germany,ARIMA(happiness ~ year),2025,NA,NA
+Germany,ARIMA(happiness ~ year),2026,NA,NA
+Ghana,ARIMA(happiness ~ year),2022,NA,NA
+Ghana,ARIMA(happiness ~ year),2023,NA,NA
+Ghana,ARIMA(happiness ~ year),2024,NA,NA
+Ghana,ARIMA(happiness ~ year),2025,NA,NA
+Ghana,ARIMA(happiness ~ year),2026,NA,NA
+Greece,ARIMA(happiness ~ year),2022,NA,NA
+Greece,ARIMA(happiness ~ year),2023,NA,NA
+Greece,ARIMA(happiness ~ year),2024,NA,NA
+Greece,ARIMA(happiness ~ year),2025,NA,NA
+Greece,ARIMA(happiness ~ year),2026,NA,NA
+Guatemala,ARIMA(happiness ~ year),2022,NA,NA
+Guatemala,ARIMA(happiness ~ year),2023,NA,NA
+Guatemala,ARIMA(happiness ~ year),2024,NA,NA
+Guatemala,ARIMA(happiness ~ year),2025,NA,NA
+Guatemala,ARIMA(happiness ~ year),2026,NA,NA
+Guinea,ARIMA(happiness ~ year),2022,NA,NA
+Guinea,ARIMA(happiness ~ year),2023,NA,NA
+Guinea,ARIMA(happiness ~ year),2024,NA,NA
+Guinea,ARIMA(happiness ~ year),2025,NA,NA
+Guinea,ARIMA(happiness ~ year),2026,NA,NA
+Haiti,ARIMA(happiness ~ year),2022,NA,NA
+Haiti,ARIMA(happiness ~ year),2023,NA,NA
+Haiti,ARIMA(happiness ~ year),2024,NA,NA
+Haiti,ARIMA(happiness ~ year),2025,NA,NA
+Haiti,ARIMA(happiness ~ year),2026,NA,NA
+Honduras,ARIMA(happiness ~ year),2022,NA,NA
+Honduras,ARIMA(happiness ~ year),2023,NA,NA
+Honduras,ARIMA(happiness ~ year),2024,NA,NA
+Honduras,ARIMA(happiness ~ year),2025,NA,NA
+Honduras,ARIMA(happiness ~ year),2026,NA,NA
+Hong Kong SAR China,ARIMA(happiness ~ year),2022,NA,NA
+Hong Kong SAR China,ARIMA(happiness ~ year),2023,NA,NA
+Hong Kong SAR China,ARIMA(happiness ~ year),2024,NA,NA
+Hong Kong SAR China,ARIMA(happiness ~ year),2025,NA,NA
+Hong Kong SAR China,ARIMA(happiness ~ year),2026,NA,NA
+Hungary,ARIMA(happiness ~ year),2022,NA,NA
+Hungary,ARIMA(happiness ~ year),2023,NA,NA
+Hungary,ARIMA(happiness ~ year),2024,NA,NA
+Hungary,ARIMA(happiness ~ year),2025,NA,NA
+Hungary,ARIMA(happiness ~ year),2026,NA,NA
+Iceland,ARIMA(happiness ~ year),2022,NA,NA
+Iceland,ARIMA(happiness ~ year),2023,NA,NA
+Iceland,ARIMA(happiness ~ year),2024,NA,NA
+Iceland,ARIMA(happiness ~ year),2025,NA,NA
+Iceland,ARIMA(happiness ~ year),2026,NA,NA
+India,ARIMA(happiness ~ year),2022,NA,NA
+India,ARIMA(happiness ~ year),2023,NA,NA
+India,ARIMA(happiness ~ year),2024,NA,NA
+India,ARIMA(happiness ~ year),2025,NA,NA
+India,ARIMA(happiness ~ year),2026,NA,NA
+Indonesia,ARIMA(happiness ~ year),2022,NA,NA
+Indonesia,ARIMA(happiness ~ year),2023,NA,NA
+Indonesia,ARIMA(happiness ~ year),2024,NA,NA
+Indonesia,ARIMA(happiness ~ year),2025,NA,NA
+Indonesia,ARIMA(happiness ~ year),2026,NA,NA
+Iran,ARIMA(happiness ~ year),2022,NA,NA
+Iran,ARIMA(happiness ~ year),2023,NA,NA
+Iran,ARIMA(happiness ~ year),2024,NA,NA
+Iran,ARIMA(happiness ~ year),2025,NA,NA
+Iran,ARIMA(happiness ~ year),2026,NA,NA
+Iraq,ARIMA(happiness ~ year),2022,NA,NA
+Iraq,ARIMA(happiness ~ year),2023,NA,NA
+Iraq,ARIMA(happiness ~ year),2024,NA,NA
+Iraq,ARIMA(happiness ~ year),2025,NA,NA
+Iraq,ARIMA(happiness ~ year),2026,NA,NA
+Ireland,ARIMA(happiness ~ year),2022,NA,NA
+Ireland,ARIMA(happiness ~ year),2023,NA,NA
+Ireland,ARIMA(happiness ~ year),2024,NA,NA
+Ireland,ARIMA(happiness ~ year),2025,NA,NA
+Ireland,ARIMA(happiness ~ year),2026,NA,NA
+Israel,ARIMA(happiness ~ year),2022,NA,NA
+Israel,ARIMA(happiness ~ year),2023,NA,NA
+Israel,ARIMA(happiness ~ year),2024,NA,NA
+Israel,ARIMA(happiness ~ year),2025,NA,NA
+Israel,ARIMA(happiness ~ year),2026,NA,NA
+Italy,ARIMA(happiness ~ year),2022,NA,NA
+Italy,ARIMA(happiness ~ year),2023,NA,NA
+Italy,ARIMA(happiness ~ year),2024,NA,NA
+Italy,ARIMA(happiness ~ year),2025,NA,NA
+Italy,ARIMA(happiness ~ year),2026,NA,NA
+Jamaica,ARIMA(happiness ~ year),2022,NA,NA
+Jamaica,ARIMA(happiness ~ year),2023,NA,NA
+Jamaica,ARIMA(happiness ~ year),2024,NA,NA
+Jamaica,ARIMA(happiness ~ year),2025,NA,NA
+Jamaica,ARIMA(happiness ~ year),2026,NA,NA
+Japan,ARIMA(happiness ~ year),2022,NA,NA
+Japan,ARIMA(happiness ~ year),2023,NA,NA
+Japan,ARIMA(happiness ~ year),2024,NA,NA
+Japan,ARIMA(happiness ~ year),2025,NA,NA
+Japan,ARIMA(happiness ~ year),2026,NA,NA
+Jordan,ARIMA(happiness ~ year),2022,NA,NA
+Jordan,ARIMA(happiness ~ year),2023,NA,NA
+Jordan,ARIMA(happiness ~ year),2024,NA,NA
+Jordan,ARIMA(happiness ~ year),2025,NA,NA
+Jordan,ARIMA(happiness ~ year),2026,NA,NA
+Kazakhstan,ARIMA(happiness ~ year),2022,NA,NA
+Kazakhstan,ARIMA(happiness ~ year),2023,NA,NA
+Kazakhstan,ARIMA(happiness ~ year),2024,NA,NA
+Kazakhstan,ARIMA(happiness ~ year),2025,NA,NA
+Kazakhstan,ARIMA(happiness ~ year),2026,NA,NA
+Kenya,ARIMA(happiness ~ year),2022,NA,NA
+Kenya,ARIMA(happiness ~ year),2023,NA,NA
+Kenya,ARIMA(happiness ~ year),2024,NA,NA
+Kenya,ARIMA(happiness ~ year),2025,NA,NA
+Kenya,ARIMA(happiness ~ year),2026,NA,NA
+Kosovo,ARIMA(happiness ~ year),2022,NA,NA
+Kosovo,ARIMA(happiness ~ year),2023,NA,NA
+Kosovo,ARIMA(happiness ~ year),2024,NA,NA
+Kosovo,ARIMA(happiness ~ year),2025,NA,NA
+Kosovo,ARIMA(happiness ~ year),2026,NA,NA
+Kuwait,ARIMA(happiness ~ year),2022,NA,NA
+Kuwait,ARIMA(happiness ~ year),2023,NA,NA
+Kuwait,ARIMA(happiness ~ year),2024,NA,NA
+Kuwait,ARIMA(happiness ~ year),2025,NA,NA
+Kuwait,ARIMA(happiness ~ year),2026,NA,NA
+Kyrgyzstan,ARIMA(happiness ~ year),2022,NA,NA
+Kyrgyzstan,ARIMA(happiness ~ year),2023,NA,NA
+Kyrgyzstan,ARIMA(happiness ~ year),2024,NA,NA
+Kyrgyzstan,ARIMA(happiness ~ year),2025,NA,NA
+Kyrgyzstan,ARIMA(happiness ~ year),2026,NA,NA
+Laos,ARIMA(happiness ~ year),2022,NA,NA
+Laos,ARIMA(happiness ~ year),2023,NA,NA
+Laos,ARIMA(happiness ~ year),2024,NA,NA
+Laos,ARIMA(happiness ~ year),2025,NA,NA
+Laos,ARIMA(happiness ~ year),2026,NA,NA
+Latvia,ARIMA(happiness ~ year),2022,NA,NA
+Latvia,ARIMA(happiness ~ year),2023,NA,NA
+Latvia,ARIMA(happiness ~ year),2024,NA,NA
+Latvia,ARIMA(happiness ~ year),2025,NA,NA
+Latvia,ARIMA(happiness ~ year),2026,NA,NA
+Lebanon,ARIMA(happiness ~ year),2022,NA,NA
+Lebanon,ARIMA(happiness ~ year),2023,NA,NA
+Lebanon,ARIMA(happiness ~ year),2024,NA,NA
+Lebanon,ARIMA(happiness ~ year),2025,NA,NA
+Lebanon,ARIMA(happiness ~ year),2026,NA,NA
+Lesotho,ARIMA(happiness ~ year),2022,NA,NA
+Lesotho,ARIMA(happiness ~ year),2023,NA,NA
+Lesotho,ARIMA(happiness ~ year),2024,NA,NA
+Lesotho,ARIMA(happiness ~ year),2025,NA,NA
+Lesotho,ARIMA(happiness ~ year),2026,NA,NA
+Liberia,ARIMA(happiness ~ year),2022,NA,NA
+Liberia,ARIMA(happiness ~ year),2023,NA,NA
+Liberia,ARIMA(happiness ~ year),2024,NA,NA
+Liberia,ARIMA(happiness ~ year),2025,NA,NA
+Liberia,ARIMA(happiness ~ year),2026,NA,NA
+Libya,ARIMA(happiness ~ year),2022,NA,NA
+Libya,ARIMA(happiness ~ year),2023,NA,NA
+Libya,ARIMA(happiness ~ year),2024,NA,NA
+Libya,ARIMA(happiness ~ year),2025,NA,NA
+Libya,ARIMA(happiness ~ year),2026,NA,NA
+Lithuania,ARIMA(happiness ~ year),2022,NA,NA
+Lithuania,ARIMA(happiness ~ year),2023,NA,NA
+Lithuania,ARIMA(happiness ~ year),2024,NA,NA
+Lithuania,ARIMA(happiness ~ year),2025,NA,NA
+Lithuania,ARIMA(happiness ~ year),2026,NA,NA
+Luxembourg,ARIMA(happiness ~ year),2022,NA,NA
+Luxembourg,ARIMA(happiness ~ year),2023,NA,NA
+Luxembourg,ARIMA(happiness ~ year),2024,NA,NA
+Luxembourg,ARIMA(happiness ~ year),2025,NA,NA
+Luxembourg,ARIMA(happiness ~ year),2026,NA,NA
+Madagascar,ARIMA(happiness ~ year),2022,NA,NA
+Madagascar,ARIMA(happiness ~ year),2023,NA,NA
+Madagascar,ARIMA(happiness ~ year),2024,NA,NA
+Madagascar,ARIMA(happiness ~ year),2025,NA,NA
+Madagascar,ARIMA(happiness ~ year),2026,NA,NA
+Malawi,ARIMA(happiness ~ year),2022,NA,NA
+Malawi,ARIMA(happiness ~ year),2023,NA,NA
+Malawi,ARIMA(happiness ~ year),2024,NA,NA
+Malawi,ARIMA(happiness ~ year),2025,NA,NA
+Malawi,ARIMA(happiness ~ year),2026,NA,NA
+Malaysia,ARIMA(happiness ~ year),2022,NA,NA
+Malaysia,ARIMA(happiness ~ year),2023,NA,NA
+Malaysia,ARIMA(happiness ~ year),2024,NA,NA
+Malaysia,ARIMA(happiness ~ year),2025,NA,NA
+Malaysia,ARIMA(happiness ~ year),2026,NA,NA
+Mali,ARIMA(happiness ~ year),2022,NA,NA
+Mali,ARIMA(happiness ~ year),2023,NA,NA
+Mali,ARIMA(happiness ~ year),2024,NA,NA
+Mali,ARIMA(happiness ~ year),2025,NA,NA
+Mali,ARIMA(happiness ~ year),2026,NA,NA
+Malta,ARIMA(happiness ~ year),2022,NA,NA
+Malta,ARIMA(happiness ~ year),2023,NA,NA
+Malta,ARIMA(happiness ~ year),2024,NA,NA
+Malta,ARIMA(happiness ~ year),2025,NA,NA
+Malta,ARIMA(happiness ~ year),2026,NA,NA
+Mauritania,ARIMA(happiness ~ year),2022,NA,NA
+Mauritania,ARIMA(happiness ~ year),2023,NA,NA
+Mauritania,ARIMA(happiness ~ year),2024,NA,NA
+Mauritania,ARIMA(happiness ~ year),2025,NA,NA
+Mauritania,ARIMA(happiness ~ year),2026,NA,NA
+Mauritius,ARIMA(happiness ~ year),2022,NA,NA
+Mauritius,ARIMA(happiness ~ year),2023,NA,NA
+Mauritius,ARIMA(happiness ~ year),2024,NA,NA
+Mauritius,ARIMA(happiness ~ year),2025,NA,NA
+Mauritius,ARIMA(happiness ~ year),2026,NA,NA
+Mexico,ARIMA(happiness ~ year),2022,NA,NA
+Mexico,ARIMA(happiness ~ year),2023,NA,NA
+Mexico,ARIMA(happiness ~ year),2024,NA,NA
+Mexico,ARIMA(happiness ~ year),2025,NA,NA
+Mexico,ARIMA(happiness ~ year),2026,NA,NA
+Moldova,ARIMA(happiness ~ year),2022,NA,NA
+Moldova,ARIMA(happiness ~ year),2023,NA,NA
+Moldova,ARIMA(happiness ~ year),2024,NA,NA
+Moldova,ARIMA(happiness ~ year),2025,NA,NA
+Moldova,ARIMA(happiness ~ year),2026,NA,NA
+Mongolia,ARIMA(happiness ~ year),2022,NA,NA
+Mongolia,ARIMA(happiness ~ year),2023,NA,NA
+Mongolia,ARIMA(happiness ~ year),2024,NA,NA
+Mongolia,ARIMA(happiness ~ year),2025,NA,NA
+Mongolia,ARIMA(happiness ~ year),2026,NA,NA
+Montenegro,ARIMA(happiness ~ year),2022,NA,NA
+Montenegro,ARIMA(happiness ~ year),2023,NA,NA
+Montenegro,ARIMA(happiness ~ year),2024,NA,NA
+Montenegro,ARIMA(happiness ~ year),2025,NA,NA
+Montenegro,ARIMA(happiness ~ year),2026,NA,NA
+Morocco,ARIMA(happiness ~ year),2022,NA,NA
+Morocco,ARIMA(happiness ~ year),2023,NA,NA
+Morocco,ARIMA(happiness ~ year),2024,NA,NA
+Morocco,ARIMA(happiness ~ year),2025,NA,NA
+Morocco,ARIMA(happiness ~ year),2026,NA,NA
+Mozambique,ARIMA(happiness ~ year),2022,NA,NA
+Mozambique,ARIMA(happiness ~ year),2023,NA,NA
+Mozambique,ARIMA(happiness ~ year),2024,NA,NA
+Mozambique,ARIMA(happiness ~ year),2025,NA,NA
+Mozambique,ARIMA(happiness ~ year),2026,NA,NA
+Myanmar (Burma),ARIMA(happiness ~ year),2022,NA,NA
+Myanmar (Burma),ARIMA(happiness ~ year),2023,NA,NA
+Myanmar (Burma),ARIMA(happiness ~ year),2024,NA,NA
+Myanmar (Burma),ARIMA(happiness ~ year),2025,NA,NA
+Myanmar (Burma),ARIMA(happiness ~ year),2026,NA,NA
+Namibia,ARIMA(happiness ~ year),2022,NA,NA
+Namibia,ARIMA(happiness ~ year),2023,NA,NA
+Namibia,ARIMA(happiness ~ year),2024,NA,NA
+Namibia,ARIMA(happiness ~ year),2025,NA,NA
+Namibia,ARIMA(happiness ~ year),2026,NA,NA
+Nepal,ARIMA(happiness ~ year),2022,NA,NA
+Nepal,ARIMA(happiness ~ year),2023,NA,NA
+Nepal,ARIMA(happiness ~ year),2024,NA,NA
+Nepal,ARIMA(happiness ~ year),2025,NA,NA
+Nepal,ARIMA(happiness ~ year),2026,NA,NA
+Netherlands,ARIMA(happiness ~ year),2022,NA,NA
+Netherlands,ARIMA(happiness ~ year),2023,NA,NA
+Netherlands,ARIMA(happiness ~ year),2024,NA,NA
+Netherlands,ARIMA(happiness ~ year),2025,NA,NA
+Netherlands,ARIMA(happiness ~ year),2026,NA,NA
+New Zealand,ARIMA(happiness ~ year),2022,NA,NA
+New Zealand,ARIMA(happiness ~ year),2023,NA,NA
+New Zealand,ARIMA(happiness ~ year),2024,NA,NA
+New Zealand,ARIMA(happiness ~ year),2025,NA,NA
+New Zealand,ARIMA(happiness ~ year),2026,NA,NA
+Nicaragua,ARIMA(happiness ~ year),2022,NA,NA
+Nicaragua,ARIMA(happiness ~ year),2023,NA,NA
+Nicaragua,ARIMA(happiness ~ year),2024,NA,NA
+Nicaragua,ARIMA(happiness ~ year),2025,NA,NA
+Nicaragua,ARIMA(happiness ~ year),2026,NA,NA
+Niger,ARIMA(happiness ~ year),2022,NA,NA
+Niger,ARIMA(happiness ~ year),2023,NA,NA
+Niger,ARIMA(happiness ~ year),2024,NA,NA
+Niger,ARIMA(happiness ~ year),2025,NA,NA
+Niger,ARIMA(happiness ~ year),2026,NA,NA
+Nigeria,ARIMA(happiness ~ year),2022,NA,NA
+Nigeria,ARIMA(happiness ~ year),2023,NA,NA
+Nigeria,ARIMA(happiness ~ year),2024,NA,NA
+Nigeria,ARIMA(happiness ~ year),2025,NA,NA
+Nigeria,ARIMA(happiness ~ year),2026,NA,NA
+North Macedonia,ARIMA(happiness ~ year),2022,NA,NA
+North Macedonia,ARIMA(happiness ~ year),2023,NA,NA
+North Macedonia,ARIMA(happiness ~ year),2024,NA,NA
+North Macedonia,ARIMA(happiness ~ year),2025,NA,NA
+North Macedonia,ARIMA(happiness ~ year),2026,NA,NA
+Norway,ARIMA(happiness ~ year),2022,NA,NA
+Norway,ARIMA(happiness ~ year),2023,NA,NA
+Norway,ARIMA(happiness ~ year),2024,NA,NA
+Norway,ARIMA(happiness ~ year),2025,NA,NA
+Norway,ARIMA(happiness ~ year),2026,NA,NA
+Pakistan,ARIMA(happiness ~ year),2022,NA,NA
+Pakistan,ARIMA(happiness ~ year),2023,NA,NA
+Pakistan,ARIMA(happiness ~ year),2024,NA,NA
+Pakistan,ARIMA(happiness ~ year),2025,NA,NA
+Pakistan,ARIMA(happiness ~ year),2026,NA,NA
+Palestinian Territories,ARIMA(happiness ~ year),2022,NA,NA
+Palestinian Territories,ARIMA(happiness ~ year),2023,NA,NA
+Palestinian Territories,ARIMA(happiness ~ year),2024,NA,NA
+Palestinian Territories,ARIMA(happiness ~ year),2025,NA,NA
+Palestinian Territories,ARIMA(happiness ~ year),2026,NA,NA
+Panama,ARIMA(happiness ~ year),2022,NA,NA
+Panama,ARIMA(happiness ~ year),2023,NA,NA
+Panama,ARIMA(happiness ~ year),2024,NA,NA
+Panama,ARIMA(happiness ~ year),2025,NA,NA
+Panama,ARIMA(happiness ~ year),2026,NA,NA
+Paraguay,ARIMA(happiness ~ year),2022,NA,NA
+Paraguay,ARIMA(happiness ~ year),2023,NA,NA
+Paraguay,ARIMA(happiness ~ year),2024,NA,NA
+Paraguay,ARIMA(happiness ~ year),2025,NA,NA
+Paraguay,ARIMA(happiness ~ year),2026,NA,NA
+Peru,ARIMA(happiness ~ year),2022,NA,NA
+Peru,ARIMA(happiness ~ year),2023,NA,NA
+Peru,ARIMA(happiness ~ year),2024,NA,NA
+Peru,ARIMA(happiness ~ year),2025,NA,NA
+Peru,ARIMA(happiness ~ year),2026,NA,NA
+Philippines,ARIMA(happiness ~ year),2022,NA,NA
+Philippines,ARIMA(happiness ~ year),2023,NA,NA
+Philippines,ARIMA(happiness ~ year),2024,NA,NA
+Philippines,ARIMA(happiness ~ year),2025,NA,NA
+Philippines,ARIMA(happiness ~ year),2026,NA,NA
+Poland,ARIMA(happiness ~ year),2022,NA,NA
+Poland,ARIMA(happiness ~ year),2023,NA,NA
+Poland,ARIMA(happiness ~ year),2024,NA,NA
+Poland,ARIMA(happiness ~ year),2025,NA,NA
+Poland,ARIMA(happiness ~ year),2026,NA,NA
+Portugal,ARIMA(happiness ~ year),2022,NA,NA
+Portugal,ARIMA(happiness ~ year),2023,NA,NA
+Portugal,ARIMA(happiness ~ year),2024,NA,NA
+Portugal,ARIMA(happiness ~ year),2025,NA,NA
+Portugal,ARIMA(happiness ~ year),2026,NA,NA
+Romania,ARIMA(happiness ~ year),2022,NA,NA
+Romania,ARIMA(happiness ~ year),2023,NA,NA
+Romania,ARIMA(happiness ~ year),2024,NA,NA
+Romania,ARIMA(happiness ~ year),2025,NA,NA
+Romania,ARIMA(happiness ~ year),2026,NA,NA
+Russia,ARIMA(happiness ~ year),2022,NA,NA
+Russia,ARIMA(happiness ~ year),2023,NA,NA
+Russia,ARIMA(happiness ~ year),2024,NA,NA
+Russia,ARIMA(happiness ~ year),2025,NA,NA
+Russia,ARIMA(happiness ~ year),2026,NA,NA
+Rwanda,ARIMA(happiness ~ year),2022,NA,NA
+Rwanda,ARIMA(happiness ~ year),2023,NA,NA
+Rwanda,ARIMA(happiness ~ year),2024,NA,NA
+Rwanda,ARIMA(happiness ~ year),2025,NA,NA
+Rwanda,ARIMA(happiness ~ year),2026,NA,NA
+Saudi Arabia,ARIMA(happiness ~ year),2022,NA,NA
+Saudi Arabia,ARIMA(happiness ~ year),2023,NA,NA
+Saudi Arabia,ARIMA(happiness ~ year),2024,NA,NA
+Saudi Arabia,ARIMA(happiness ~ year),2025,NA,NA
+Saudi Arabia,ARIMA(happiness ~ year),2026,NA,NA
+Senegal,ARIMA(happiness ~ year),2022,NA,NA
+Senegal,ARIMA(happiness ~ year),2023,NA,NA
+Senegal,ARIMA(happiness ~ year),2024,NA,NA
+Senegal,ARIMA(happiness ~ year),2025,NA,NA
+Senegal,ARIMA(happiness ~ year),2026,NA,NA
+Serbia,ARIMA(happiness ~ year),2022,NA,NA
+Serbia,ARIMA(happiness ~ year),2023,NA,NA
+Serbia,ARIMA(happiness ~ year),2024,NA,NA
+Serbia,ARIMA(happiness ~ year),2025,NA,NA
+Serbia,ARIMA(happiness ~ year),2026,NA,NA
+Sierra Leone,ARIMA(happiness ~ year),2022,NA,NA
+Sierra Leone,ARIMA(happiness ~ year),2023,NA,NA
+Sierra Leone,ARIMA(happiness ~ year),2024,NA,NA
+Sierra Leone,ARIMA(happiness ~ year),2025,NA,NA
+Sierra Leone,ARIMA(happiness ~ year),2026,NA,NA
+Singapore,ARIMA(happiness ~ year),2022,NA,NA
+Singapore,ARIMA(happiness ~ year),2023,NA,NA
+Singapore,ARIMA(happiness ~ year),2024,NA,NA
+Singapore,ARIMA(happiness ~ year),2025,NA,NA
+Singapore,ARIMA(happiness ~ year),2026,NA,NA
+Slovakia,ARIMA(happiness ~ year),2022,NA,NA
+Slovakia,ARIMA(happiness ~ year),2023,NA,NA
+Slovakia,ARIMA(happiness ~ year),2024,NA,NA
+Slovakia,ARIMA(happiness ~ year),2025,NA,NA
+Slovakia,ARIMA(happiness ~ year),2026,NA,NA
+Slovenia,ARIMA(happiness ~ year),2022,NA,NA
+Slovenia,ARIMA(happiness ~ year),2023,NA,NA
+Slovenia,ARIMA(happiness ~ year),2024,NA,NA
+Slovenia,ARIMA(happiness ~ year),2025,NA,NA
+Slovenia,ARIMA(happiness ~ year),2026,NA,NA
+South Africa,ARIMA(happiness ~ year),2022,NA,NA
+South Africa,ARIMA(happiness ~ year),2023,NA,NA
+South Africa,ARIMA(happiness ~ year),2024,NA,NA
+South Africa,ARIMA(happiness ~ year),2025,NA,NA
+South Africa,ARIMA(happiness ~ year),2026,NA,NA
+South Korea,ARIMA(happiness ~ year),2022,NA,NA
+South Korea,ARIMA(happiness ~ year),2023,NA,NA
+South Korea,ARIMA(happiness ~ year),2024,NA,NA
+South Korea,ARIMA(happiness ~ year),2025,NA,NA
+South Korea,ARIMA(happiness ~ year),2026,NA,NA
+Spain,ARIMA(happiness ~ year),2022,NA,NA
+Spain,ARIMA(happiness ~ year),2023,NA,NA
+Spain,ARIMA(happiness ~ year),2024,NA,NA
+Spain,ARIMA(happiness ~ year),2025,NA,NA
+Spain,ARIMA(happiness ~ year),2026,NA,NA
+Sri Lanka,ARIMA(happiness ~ year),2022,NA,NA
+Sri Lanka,ARIMA(happiness ~ year),2023,NA,NA
+Sri Lanka,ARIMA(happiness ~ year),2024,NA,NA
+Sri Lanka,ARIMA(happiness ~ year),2025,NA,NA
+Sri Lanka,ARIMA(happiness ~ year),2026,NA,NA
+Sweden,ARIMA(happiness ~ year),2022,NA,NA
+Sweden,ARIMA(happiness ~ year),2023,NA,NA
+Sweden,ARIMA(happiness ~ year),2024,NA,NA
+Sweden,ARIMA(happiness ~ year),2025,NA,NA
+Sweden,ARIMA(happiness ~ year),2026,NA,NA
+Switzerland,ARIMA(happiness ~ year),2022,NA,NA
+Switzerland,ARIMA(happiness ~ year),2023,NA,NA
+Switzerland,ARIMA(happiness ~ year),2024,NA,NA
+Switzerland,ARIMA(happiness ~ year),2025,NA,NA
+Switzerland,ARIMA(happiness ~ year),2026,NA,NA
+Taiwan,ARIMA(happiness ~ year),2022,NA,NA
+Taiwan,ARIMA(happiness ~ year),2023,NA,NA
+Taiwan,ARIMA(happiness ~ year),2024,NA,NA
+Taiwan,ARIMA(happiness ~ year),2025,NA,NA
+Taiwan,ARIMA(happiness ~ year),2026,NA,NA
+Tajikistan,ARIMA(happiness ~ year),2022,NA,NA
+Tajikistan,ARIMA(happiness ~ year),2023,NA,NA
+Tajikistan,ARIMA(happiness ~ year),2024,NA,NA
+Tajikistan,ARIMA(happiness ~ year),2025,NA,NA
+Tajikistan,ARIMA(happiness ~ year),2026,NA,NA
+Tanzania,ARIMA(happiness ~ year),2022,NA,NA
+Tanzania,ARIMA(happiness ~ year),2023,NA,NA
+Tanzania,ARIMA(happiness ~ year),2024,NA,NA
+Tanzania,ARIMA(happiness ~ year),2025,NA,NA
+Tanzania,ARIMA(happiness ~ year),2026,NA,NA
+Thailand,ARIMA(happiness ~ year),2022,NA,NA
+Thailand,ARIMA(happiness ~ year),2023,NA,NA
+Thailand,ARIMA(happiness ~ year),2024,NA,NA
+Thailand,ARIMA(happiness ~ year),2025,NA,NA
+Thailand,ARIMA(happiness ~ year),2026,NA,NA
+Togo,ARIMA(happiness ~ year),2022,NA,NA
+Togo,ARIMA(happiness ~ year),2023,NA,NA
+Togo,ARIMA(happiness ~ year),2024,NA,NA
+Togo,ARIMA(happiness ~ year),2025,NA,NA
+Togo,ARIMA(happiness ~ year),2026,NA,NA
+Trinidad & Tobago,ARIMA(happiness ~ year),2021,NA,NA
+Trinidad & Tobago,ARIMA(happiness ~ year),2022,NA,NA
+Trinidad & Tobago,ARIMA(happiness ~ year),2023,NA,NA
+Trinidad & Tobago,ARIMA(happiness ~ year),2024,NA,NA
+Trinidad & Tobago,ARIMA(happiness ~ year),2025,NA,NA
+Tunisia,ARIMA(happiness ~ year),2022,NA,NA
+Tunisia,ARIMA(happiness ~ year),2023,NA,NA
+Tunisia,ARIMA(happiness ~ year),2024,NA,NA
+Tunisia,ARIMA(happiness ~ year),2025,NA,NA
+Tunisia,ARIMA(happiness ~ year),2026,NA,NA
+Turkey,ARIMA(happiness ~ year),2022,NA,NA
+Turkey,ARIMA(happiness ~ year),2023,NA,NA
+Turkey,ARIMA(happiness ~ year),2024,NA,NA
+Turkey,ARIMA(happiness ~ year),2025,NA,NA
+Turkey,ARIMA(happiness ~ year),2026,NA,NA
+Turkmenistan,ARIMA(happiness ~ year),2022,NA,NA
+Turkmenistan,ARIMA(happiness ~ year),2023,NA,NA
+Turkmenistan,ARIMA(happiness ~ year),2024,NA,NA
+Turkmenistan,ARIMA(happiness ~ year),2025,NA,NA
+Turkmenistan,ARIMA(happiness ~ year),2026,NA,NA
+Uganda,ARIMA(happiness ~ year),2022,NA,NA
+Uganda,ARIMA(happiness ~ year),2023,NA,NA
+Uganda,ARIMA(happiness ~ year),2024,NA,NA
+Uganda,ARIMA(happiness ~ year),2025,NA,NA
+Uganda,ARIMA(happiness ~ year),2026,NA,NA
+Ukraine,ARIMA(happiness ~ year),2022,NA,NA
+Ukraine,ARIMA(happiness ~ year),2023,NA,NA
+Ukraine,ARIMA(happiness ~ year),2024,NA,NA
+Ukraine,ARIMA(happiness ~ year),2025,NA,NA
+Ukraine,ARIMA(happiness ~ year),2026,NA,NA
+United Arab Emirates,ARIMA(happiness ~ year),2022,NA,NA
+United Arab Emirates,ARIMA(happiness ~ year),2023,NA,NA
+United Arab Emirates,ARIMA(happiness ~ year),2024,NA,NA
+United Arab Emirates,ARIMA(happiness ~ year),2025,NA,NA
+United Arab Emirates,ARIMA(happiness ~ year),2026,NA,NA
+United Kingdom,ARIMA(happiness ~ year),2022,NA,NA
+United Kingdom,ARIMA(happiness ~ year),2023,NA,NA
+United Kingdom,ARIMA(happiness ~ year),2024,NA,NA
+United Kingdom,ARIMA(happiness ~ year),2025,NA,NA
+United Kingdom,ARIMA(happiness ~ year),2026,NA,NA
+United States,ARIMA(happiness ~ year),2022,NA,NA
+United States,ARIMA(happiness ~ year),2023,NA,NA
+United States,ARIMA(happiness ~ year),2024,NA,NA
+United States,ARIMA(happiness ~ year),2025,NA,NA
+United States,ARIMA(happiness ~ year),2026,NA,NA
+Uruguay,ARIMA(happiness ~ year),2022,NA,NA
+Uruguay,ARIMA(happiness ~ year),2023,NA,NA
+Uruguay,ARIMA(happiness ~ year),2024,NA,NA
+Uruguay,ARIMA(happiness ~ year),2025,NA,NA
+Uruguay,ARIMA(happiness ~ year),2026,NA,NA
+Uzbekistan,ARIMA(happiness ~ year),2022,NA,NA
+Uzbekistan,ARIMA(happiness ~ year),2023,NA,NA
+Uzbekistan,ARIMA(happiness ~ year),2024,NA,NA
+Uzbekistan,ARIMA(happiness ~ year),2025,NA,NA
+Uzbekistan,ARIMA(happiness ~ year),2026,NA,NA
+Venezuela,ARIMA(happiness ~ year),2022,NA,NA
+Venezuela,ARIMA(happiness ~ year),2023,NA,NA
+Venezuela,ARIMA(happiness ~ year),2024,NA,NA
+Venezuela,ARIMA(happiness ~ year),2025,NA,NA
+Venezuela,ARIMA(happiness ~ year),2026,NA,NA
+Vietnam,ARIMA(happiness ~ year),2022,NA,NA
+Vietnam,ARIMA(happiness ~ year),2023,NA,NA
+Vietnam,ARIMA(happiness ~ year),2024,NA,NA
+Vietnam,ARIMA(happiness ~ year),2025,NA,NA
+Vietnam,ARIMA(happiness ~ year),2026,NA,NA
+Yemen,ARIMA(happiness ~ year),2022,NA,NA
+Yemen,ARIMA(happiness ~ year),2023,NA,NA
+Yemen,ARIMA(happiness ~ year),2024,NA,NA
+Yemen,ARIMA(happiness ~ year),2025,NA,NA
+Yemen,ARIMA(happiness ~ year),2026,NA,NA
+Zambia,ARIMA(happiness ~ year),2022,NA,NA
+Zambia,ARIMA(happiness ~ year),2023,NA,NA
+Zambia,ARIMA(happiness ~ year),2024,NA,NA
+Zambia,ARIMA(happiness ~ year),2025,NA,NA
+Zambia,ARIMA(happiness ~ year),2026,NA,NA
+Zimbabwe,ARIMA(happiness ~ year),2022,NA,NA
+Zimbabwe,ARIMA(happiness ~ year),2023,NA,NA
+Zimbabwe,ARIMA(happiness ~ year),2024,NA,NA
+Zimbabwe,ARIMA(happiness ~ year),2025,NA,NA
+Zimbabwe,ARIMA(happiness ~ year),2026,NA,NA

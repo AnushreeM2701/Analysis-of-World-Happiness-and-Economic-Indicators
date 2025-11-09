@@ -1,0 +1,12 @@
+
+	Welch Two Sample t-test
+
+data:  happiness by treat_freedom
+t = -12.568, df = 1065.9, p-value < 2.2e-16
+alternative hypothesis: true difference in means between group 0 and group 1 is not equal to 0
+95 percent confidence interval:
+ -0.9227237 -0.6735106
+sample estimates:
+mean in group 0 mean in group 1 
+       5.014401        5.812519 
+
